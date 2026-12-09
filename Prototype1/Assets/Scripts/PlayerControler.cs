@@ -11,6 +11,6 @@ public class NewMonoBehaviourScript : MonoBehaviour
     void Update()
     {
         // Move the vehicle forward
-        transform.Translate(Vector3.forward * Time.deltaTime * 5);
+        transform.Translate(0, 0, 1);
     }
 }
