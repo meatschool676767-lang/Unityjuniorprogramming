@@ -12,7 +12,9 @@ sealed partial class ReadmeEditor : Editor
 
     [OnCodeLoaded]
     static void OnCodeLoaded()
-        => EditorApplication.delayCall += SelectReadmeAutomatically;
+    {
+        EditorApplication.delayCall += SelectReadmeAutomatically;
+    }
 
     static void SelectReadmeAutomatically()
     {
