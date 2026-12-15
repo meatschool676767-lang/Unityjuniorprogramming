@@ -5,18 +5,18 @@ using Unity.Scripting.LifecycleManagement;
 using UnityEngine.UIElements;
 
 [CustomEditor(typeof(Readme))]
-sealed partial class ReadmeEditor : Editor
+internal sealed partial class ReadmeEditor : Editor
 {
-    const string k_ShowedReadmeSessionStateName = "ReadmeEditor.showedReadme";
-    const string k_ReadmeSourceDirectory = "Assets/TutorialInfo";
+    private const string k_ShowedReadmeSessionStateName = "ReadmeEditor.showedReadme";
+    private const string k_ReadmeSourceDirectory = "Assets/TutorialInfo";
 
     [OnCodeLoaded]
-    static void OnCodeLoaded()
+    private static void OnCodeLoaded()
     {
         EditorApplication.delayCall += SelectReadmeAutomatically;
     }
 
-    static void SelectReadmeAutomatically()
+    private static void SelectReadmeAutomatically()
     {
         if (!SessionState.GetBool(k_ShowedReadmeSessionStateName, false))
         {
@@ -25,7 +25,7 @@ sealed partial class ReadmeEditor : Editor
         }
     }
 
-    static Readme SelectReadme()
+    private static Readme SelectReadme()
     {
         var ids = AssetDatabase.FindAssetGUIDs("Readme t:Readme");
         if (ids.Length != 1)
@@ -39,7 +39,7 @@ sealed partial class ReadmeEditor : Editor
         return readmeObject;
     }
 
-    static void RemoveTutorial()
+    private static void RemoveTutorial()
     {
         if (EditorUtility.DisplayDialog("Remove Readme Assets",
                                         $"All contents under {k_ReadmeSourceDirectory} will be removed, are you sure you want to proceed?",
