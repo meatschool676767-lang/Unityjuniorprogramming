@@ -4,6 +4,7 @@ using UnityEngine;
 public class NewMonoBehaviourScript : MonoBehaviour
 {
     private float speed = 5.0f;
+    public float turnspeed;
     private void Start()
     {
         
@@ -13,6 +14,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     {
         // Move the vehicle forward
         transform.Translate(Vector3.forward * Time.deltaTime * speed);
+        transform.Translate(Vector3.right * Time.deltaTime * turnspeed);
     }
 }
 
