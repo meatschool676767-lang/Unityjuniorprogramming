@@ -355,6 +355,97 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bddf6a1efd45eac4ba7c816edaa2d90e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  turnspeed: 0
+  moveaction:
+    m_Name: Moveaction
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 56bfd47b-6c31-41d3-96c0-a83557057451
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 2D Vector
+      m_Id: 8eea3097-77fd-44c6-9c35-d61d9e977031
+      m_Path: 2DVector
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 4
+    - m_Name: up
+      m_Id: db9c07bc-9ae0-4129-85b5-f0d15b28b2aa
+      m_Path: <Keyboard>/w
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: down
+      m_Id: ac8fbb8c-d4de-4e78-9f0a-ed5c45a147c7
+      m_Path: <Keyboard>/s
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 9b5266d3-691c-43d7-930a-0328f0ad34ed
+      m_Path: <Keyboard>/a
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 67dc7ae1-327f-4b93-b0f1-688aac6797b0
+      m_Path: <Keyboard>/d
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: 2D Vector
+      m_Id: e73186d2-ea01-48d1-9ad2-233018bbd587
+      m_Path: 2DVector
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 4bfc7b06-2f04-4f75-8eda-a56461e55238
+      m_Path: <Keyboard>/upArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 827fc3d2-064e-42cc-8db3-2ca5e53adb30
+      m_Path: <Keyboard>/downArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: left
+      m_Id: e8094504-4ff8-4aa1-b6cc-dc875e8537d1
+      m_Path: <Keyboard>/leftArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    - m_Name: right
+      m_Id: ae4f05d4-f35d-429c-8a3a-dced55a62300
+      m_Path: <Keyboard>/rightArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Moveaction
+      m_Flags: 8
+    m_Flags: 0
+    m_Priority: 0
 --- !u!54 &269489330
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -759,6 +850,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bddf6a1efd45eac4ba7c816edaa2d90e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  turnspeed: 0
+  moveaction:
+    m_Name: 
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 0a430778-c7c1-45fa-abee-f6b0f29e67f1
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
 --- !u!1001 &701413062
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1627,7 +1729,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7317731328111405690, guid: 5f0963a629b97442587b7f3ece766e42, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 148.23877
+      value: 149.1
       objectReference: {fileID: 0}
     - target: {fileID: 7317731328111405690, guid: 5f0963a629b97442587b7f3ece766e42, type: 3}
       propertyPath: m_LocalPosition.z
