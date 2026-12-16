@@ -1,10 +1,12 @@
 
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
     private float speed = 5.0f;
     public float turnspeed;
+    public InputAction moveaction;
     private void Start()
     {
         
